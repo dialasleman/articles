@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+   <meta charset='UTF-8'>
+   <title>{{ title }}</title>
+   <meta name='viewport' content='width=device-width, initial-scale=1'>
+</head>
+
+<body>
+   <nav class="navbar">
+      <div>
+         <ul>
+            <li class="navbar-item">
+               <a href="/">Acceuil</a>
+            </li>
+            <li class="navbar-item">
+               <a href="/articles">Articles</a>
+            </li>
+         </ul>
+      </div>
+   </nav>
+
+   <div class="content">
+      {% block content %}{% endblock %}
+   </div>
+
+</body>
+
+</html>
